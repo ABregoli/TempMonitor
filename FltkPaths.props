@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Percorsi di FLTK. Per non scrivere percorsi personali nel repository usa UNO di questi modi:
+   1) variabile d'ambiente FLTK_DIR (es. setx FLTK_DIR "D:\lib\fltk-1.4"), poi riavvia Visual Studio;
+   2) file FltkPaths.user.props accanto alla soluzione (escluso da git, vedi FltkPaths.user.props.example).
+  In mancanza di entrambi si usa ..\fltk (cartella fltk accanto a quella del progetto).
+
+  FLTK_DIR       = sorgenti FLTK (contiene la cartella FL\)
+  FLTK_BUILD_DIR = cartella di build CMake (contiene FL\fl_config.h e lib\Debug, lib\Release)
+  FLTK_LIB_DIR   = cartella con fltk.lib / fltkd.lib
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildThisFileDirectory)FltkPaths.user.props" Condition="Exists('$(MSBuildThisFileDirectory)FltkPaths.user.props')" />
+  <PropertyGroup Label="UserMacros">
+    <FLTK_DIR Condition="'$(FLTK_DIR)'==''">$(MSBuildThisFileDirectory)..\fltk</FLTK_DIR>
+    <FLTK_BUILD_DIR Condition="'$(FLTK_BUILD_DIR)'==''">$(FLTK_DIR)\build</FLTK_BUILD_DIR>
+    <FLTK_LIB_DIR Condition="'$(FLTK_LIB_DIR)'==''">$(FLTK_BUILD_DIR)\lib\$(Configuration)</FLTK_LIB_DIR>
+    <FLTK_LIB Condition="'$(Configuration)'=='Debug'">fltkd.lib</FLTK_LIB>
+    <FLTK_LIB Condition="'$(Configuration)'!='Debug'">fltk.lib</FLTK_LIB>
+  </PropertyGroup>
+  <ItemGroup>
+    <BuildMacro Include="FLTK_DIR"><Value>$(FLTK_DIR)</Value></BuildMacro>
+    <BuildMacro Include="FLTK_BUILD_DIR"><Value>$(FLTK_BUILD_DIR)</Value></BuildMacro>
+    <BuildMacro Include="FLTK_LIB_DIR"><Value>$(FLTK_LIB_DIR)</Value></BuildMacro>
+    <BuildMacro Include="FLTK_LIB"><Value>$(FLTK_LIB)</Value></BuildMacro>
+  </ItemGroup>
+</Project>

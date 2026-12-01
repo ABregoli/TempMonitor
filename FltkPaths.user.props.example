@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copia questo file come FltkPaths.user.props (escluso da git) e indica i tuoi percorsi locali. -->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <FLTK_DIR>C:\percorso\di\fltk-1.4</FLTK_DIR>
+    <!-- facoltativi:
+    <FLTK_BUILD_DIR>$(FLTK_DIR)\build</FLTK_BUILD_DIR>
+    <FLTK_LIB_DIR>$(FLTK_BUILD_DIR)\lib\$(Configuration)</FLTK_LIB_DIR>
+    -->
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core"><UniqueIdentifier>{40E3E0E2-0E15-41A4-BA12-6313DA9AFD74}</UniqueIdentifier></Filter>
+    <Filter Include="Platform"><UniqueIdentifier>{9E7347DF-3EFA-4529-BF8F-B8FBA233FF46}</UniqueIdentifier></Filter>
+    <Filter Include="Test"><UniqueIdentifier>{39084B91-EE65-4FB7-94A9-F1CD6AC0D447}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\core\CsvWriter.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="src\core\History.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="src\core\Monitor.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="src\core\Scheduler.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="src\core\TimeUtil.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="src\core\Trigger.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="src\platform\ProviderFactory.cpp"><Filter>Platform</Filter></ClCompile>
+    <ClCompile Include="src\platform\WindowsSensors.cpp"><Filter>Platform</Filter></ClCompile>
+    <ClCompile Include="src\platform\NvmlSensors.cpp"><Filter>Platform</Filter></ClCompile>
+    <ClCompile Include="src\platform\SimulatedSensors.cpp"><Filter>Platform</Filter></ClCompile>
+    <ClCompile Include="src\platform\LinuxSensors.cpp"><Filter>Platform</Filter></ClCompile>
+    <ClCompile Include="src\platform\MacSensors.cpp"><Filter>Platform</Filter></ClCompile>
+    <ClCompile Include="tests\core_selftest.cpp"><Filter>Test</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\CsvWriter.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\History.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\Monitor.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\Scheduler.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\SensorProvider.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\TimeUtil.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\Trigger.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="src\core\Types.h"><Filter>Core</Filter></ClInclude>
+  </ItemGroup>
+</Project>
